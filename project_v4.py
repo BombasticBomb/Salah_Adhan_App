@@ -77,7 +77,8 @@ else:
 
 
 #Adhan setup
-pygame.mixer.init()
+# Initialize with a larger buffer to prevent crackling/stuttering
+pygame.mixer.init(frequency=44100, size=-16, channels=2, buffer=4096)
 adhan = pygame.mixer.Sound("adhan.mp3")
 adhan.stop()
 
