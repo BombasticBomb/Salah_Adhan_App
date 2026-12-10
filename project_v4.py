@@ -85,7 +85,7 @@ adhan.stop()
 current_hour = 0
 current_minute = 0
 current_second = 0
-
+al1_hour, al1_minute, al_second = 22, 52, 0
 
 print("\nPrayer Times (24-hour format)")
 print("----------------------------")
@@ -106,6 +106,12 @@ def adhan_alarm():
                     print(f"\rTime: {now}", end="")
                     print("\n*****************")
                     print(f"*It's time for Salah!")
+                    print("*****************")
+                    adhan.play()
+                elif(current_hour == al1_hour and current_minute == al1_minute and current_second == al1_second):
+                    print(f"\rTime: {now}", end="")
+                    print("\n*****************")
+                    print(f"*Wake Up!")
                     print("*****************")
                     adhan.play()
 
