@@ -90,7 +90,7 @@ current_hour = 0
 current_minute = 0
 current_second = 0
 al1_hour, al1_minute, al1_second = 6, 40, 0
-al2_hour, al2_minute, al2_second = 7, 2, 0
+al2_hour, al2_minute, al2_second = 6, 58, 0
 
 print("\nPrayer Times (24-hour format)")
 print("----------------------------")
