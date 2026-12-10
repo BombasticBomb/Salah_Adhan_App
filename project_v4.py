@@ -81,11 +81,16 @@ else:
 pygame.mixer.init(frequency=44100, size=-16, channels=2, buffer=4096)
 adhan = pygame.mixer.Sound("adhan.mp3")
 adhan.stop()
+piano = pygame.mixer.Sound("piano.mp3")
+piano.stop()
+alarm = pygame.mixer.Sound("alarm.mp3")
+alarm.stop()
 
 current_hour = 0
 current_minute = 0
 current_second = 0
-al1_hour, al1_minute, al1_second = 22, 58, 0
+al1_hour, al1_minute, al1_second = 23, 11, 0
+al2_hour, al2_minute, al2_second = 23, 13, 0
 
 print("\nPrayer Times (24-hour format)")
 print("----------------------------")
@@ -103,6 +108,8 @@ def adhan_alarm():
             
             #Alarm 1
             if(current_hour == al1_hour and current_minute == al1_minute and current_second == al1_second):
+                   adhan.play()
+            if(current_hour == al2_hour and current_minute == al2_minute and current_second == al2_second):
                    adhan.play()
             
             for prayertime in prayertimes:
